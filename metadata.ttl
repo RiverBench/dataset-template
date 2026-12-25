@@ -87,10 +87,10 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         # rb:hasSubjectShape [  ] ;
     ] ;
     rb:conformsToRdf11 "" ; # true or false
-    rb:conformsToRdfStarDraft_20211217 "" ; # true or false
+    rb:conformsToRdf12 "" ; # true or false
     rb:usesGeneralizedRdfDatasets "" ; # true or false
     rb:usesGeneralizedTriples "" ; # true or false
-    rb:usesRdfStar "" ; # true or false
+    rb:usesTripleTerms "" ; # true or false
     
     # Add any additional metadata here
     # Examples of useful properties:
